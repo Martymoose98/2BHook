@@ -1,12 +1,18 @@
-# Builds 2BHook (Release x64) on every push and pull request to master. It doesn't release; the
-# DLL and PDB are kept as a workflow artifact for a few days.
+# Builds 2BHook (Release x64) on every push and pull request to master, unless it only changes
+# documentation. It doesn't release; the DLL and PDB are kept as a workflow artifact for a few days.
 name: Build
 
 on:
   push:
     branches: [master]
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
   pull_request:
     branches: [master]
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
   workflow_dispatch:
 
 permissions:
