@@ -3,6 +3,8 @@
 A mod menu for NieR:Automata: an ImGui overlay injected into the game, with gameplay, camera,
 visual, spawning and debugging tools.
 
+**Also by me: [CapgrasDelusion](https://github.com/Martymoose98/CapgrasDelusion)**, NieR Replicant rebuilt in C++. The start of the story is playable, and you can even play as Kainé. You need your own copy of the game, and for now you build it from source.
+
 <!--- [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) --->
 
 ## Table of Contents
